@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: #111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Container */
+.login-container {
+    width: 900px;
+    height: 520px;
+    display: flex;
+    background: #1c1c1c;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+/* Left Image Section */
+.image-section {
+    width: 50%;
+    position: relative;
+}
+
+.image-section img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.image-text {
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+    color: #fff;
+}
+
+.image-text h2 {
+    font-size: 26px;
+    margin-bottom: 5px;
+}
+
+.image-text p {
+    font-size: 14px;
+    color: #ddd;
+}
+
+/* Right Form Section */
+.form-section {
+    width: 50%;
+    padding: 50px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: #121212;
+}
+
+.form-section h2 {
+    font-size: 26px;
+    margin-bottom: 30px;
+    color: #fff;
+}
+
+/* Inputs */
+.form-section input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    background: #2a2a2a;
+    border: 1px solid #333;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 14px;
+}
+
+.form-section input::placeholder {
+    color: #aaa;
+}
+
+.form-section input:focus {
+    outline: none;
+    border-color: #0c016e; /* Ferrari red */
+}
+
+/* Buttons */
+.form-section button {
+    width: 100%;
+    padding: 12px;
+    background: #0c016e;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.form-section button:hover {
+    background: #0c016e;
+}
+
+/* Google Button (optional) */
+.google-btn {
+    margin-top: 15px;
+    background: #fff;
+    color: #000;
+    font-weight: 600;
+}
+
+.google-btn:hover {
+    background: #e5e5e5;
+}
+
+/* Signup / Login Text */
+.signup-text {
+    margin-top: 25px;
+    font-size: 14px;
+    color: #aaa;
+    text-align: center;
+}
+
+.signup-text a {
+    color: #160383;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.signup-text a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .login-container {
+        width: 95%;
+        height: auto;
+        flex-direction: column;
+    }
+
+    .image-section {
+        width: 100%;
+        height: 220px;
+    }
+
+    .form-section {
+        width: 100%;
+    }
+}
