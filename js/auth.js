@@ -3,7 +3,7 @@ document.getElementById("loginForm")?.addEventListener("submit", function(e) {
     e.preventDefault();
 
     alert("Login successful (backend will be added later)");
-    // window.location.href = "dashboard.html";
+    window.location.href = "template/index.html";
 });
 
 // REGISTER

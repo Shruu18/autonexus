@@ -6,3 +6,6 @@ document.getElementById("exploreBtn").addEventListener("click", () => {
     // Later you can redirect:
     // window.location.href = "vehicles.html";
 });
+function goToDashboard() {
+    window.location.href = "template/index.html";
+}

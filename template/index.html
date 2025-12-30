@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AutoNexus — AI Car Suggestions & Rental</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- SQLite (sql.js) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.8.0/sql-wasm.js"></script>
+
+  <!-- App Script -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">
+      <div class="badge">AI</div>
+      <div>
+        AutoNexus
+        <div style="font-size:12px;color:var(--muted);font-weight:600">
+          Car Suggestion & Rental
+        </div>
+      </div>
+    </div>
+
+    <nav>
+      <a href="#" id="navVehicles">Vehicles</a>
+      <a href="#" id="navPricing">Pricing</a>
+      <a href="#" id="navContact">Contact</a>
+      <button id="themeToggle" class="btn ghost">🌙</button>
+
+      <a href="#" id="openFullChat" class="cta">AI Assist</a>
+      <div style="width:12px"></div>
+      <div id="userArea"></div>
+    </nav>
+  </header>
+
+  <section class="top-hero" style="margin:0 28px 12px">
+    <div style="flex:1">
+      <h2 style="margin:0">Rent Your Perfect Car — with AI Help</h2>
+      <div class="mini">
+        Fast search, smart suggestions and simulated bookings — all in your browser.
+      </div>
+
+      <div style="display:flex;gap:10px;margin-top:10px">
+        <div class="searchbar">
+          <span class="badge-small">Pickup</span>
+          <input id="searchLocation" placeholder="City or location (e.g., Bangalore)" />
+          <input id="searchDates" placeholder="Pickup - Drop (e.g., 2025-12-01 to 2025-12-05)" />
+          <button class="btn primary" id="btnSearch">Search</button>
+        </div>
+        <button class="btn ghost" id="btnReset">Reset filters</button>
+      </div>
+    </div>
+
+    <div style="width:320px;text-align:right">
+      <img
+        src="https://images.unsplash.com/photo-1549921296-3a1d1f6a9f82?q=80&w=800&auto=format&fit=crop"
+        style="width:100%;border-radius:10px;box-shadow:var(--shadow)"
+      />
+    </div>
+  </section>
+
+  <main>
+    <aside class="panel">
+      <h4>Filters</h4>
+
+      <div>
+        <div class="range-label">
+          <span>Price/day</span>
+          <span id="priceRangeLabel">Any</span>
+        </div>
+        <input type="range" id="priceRange" min="0" max="300" />
+      </div>
+
+      <h4>Car Type</h4>
+      <div class="filter-row" id="carTypeChips"></div>
+
+      <h4>Fuel</h4>
+      <div class="filter-row" id="fuelChips"></div>
+
+      <h4>Transmission</h4>
+      <div class="filter-row" id="txChips"></div>
+
+      <h4>Sort By</h4>
+      <select id="sortBy">
+        <option value="popular">Most popular</option>
+        <option value="price_asc">Price: Low → High</option>
+        <option value="price_desc">Price: High → Low</option>
+        <option value="mileage_asc">Mileage</option>
+      </select>
+
+      <h4>Recently Viewed</h4>
+      <div id="recentList" class="recent">— none yet —</div>
+
+      <h4>Favorites</h4>
+      <div id="favList" class="recent">— none yet —</div>
+    </aside>
+
+    <section>
+      <div class="row">
+        <h3>Available Cars</h3>
+        <div class="mini muted">
+          Showing <span id="countShown">0</span> cars
+        </div>
+      </div>
+      <div class="grid" id="carsGrid"></div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal" id="bookingModal">
+      <h3 id="modalTitle"></h3>
+      <div id="modalCarSummary"></div>
+
+      <input id="bkPickup" placeholder="Pickup date" />
+      <input id="bkDrop" placeholder="Drop date" />
+      <input id="bkPickupLocation" placeholder="Pickup location" />
+      <select id="bkAddon">
+        <option value="">Add-ons</option>
+        <option value="gps">GPS</option>
+        <option value="baby">Baby Seat</option>
+        <option value="ins">Insurance</option>
+      </select>
+
+      <div id="loginPrompt"></div>
+
+      <button id="cancelBooking">Cancel</button>
+      <button id="confirmBooking" class="primary">Confirm Booking</button>
+    </div>
+  </div>
+
+  <div class="chat-widget" id="chatWidget">
+    AI
+    <div class="ping"></div>
+  </div>
+
+  <div class="chat-drawer" id="chatDrawer">
+    <div class="chat-header">AI Touch Assistant</div>
+    <div class="chat-body" id="chatBody"></div>
+    <div class="chat-controls">
+      <input id="chatInput" placeholder="Ask for a car..." />
+      <button id="sendChat" class="primary">Send</button>
+    </div>
+  </div>
+
+  <footer>
+    AutoNexus — AI Car Rental Demo (client-only, SQLite via sql.js)
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Aurora X1",
+    "make": "Hyundai",
+    "model": "Aurora X1",
+    "year": 2022,
+    "color": "Pearl White",
+    "mileage": 18,
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seats": 5,
+    "pricePerDay": 35,
+    "image": "https://images.unsplash.com/photo-1542362567-b07e54358753",
+    "rating": 4.5,
+    "description": "Comfortable city sedan with good mileage."
+  },
+  {
+    "id": 2,
+    "name": "Atlas SUV",
+    "make": "Toyota",
+    "model": "Atlas",
+    "year": 2021,
+    "color": "Deep Blue",
+    "mileage": 14,
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "seats": 7,
+    "pricePerDay": 60,
+    "image": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c",
+    "rating": 4.7,
+    "description": "Spacious SUV for family trips and highways."
+  },
+  {
+    "id": 3,
+    "name": "Comet EV",
+    "make": "Tesla",
+    "model": "Comet",
+    "year": 2024,
+    "color": "Silver",
+    "mileage": 0,
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "seats": 5,
+    "pricePerDay": 95,
+    "image": "https://images.unsplash.com/photo-1519643381401-22c77e60520e",
+    "rating": 4.9,
+    "description": "High-performance electric vehicle."
+  }
+]
